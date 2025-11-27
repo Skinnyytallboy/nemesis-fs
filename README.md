@@ -161,51 +161,18 @@ Uses first-fit block allocation which is just a fancy way of saying "finds the f
 ## Error Messages (When Things Go Wrong)
 
 This thing actually handles errors instead of just crashing like a Tesla on autopilot:
-- File not found (you probably typo'd)
+- File not found
 - Already exists (get more creative with names)
 - No space left (you filled up 512 KB somehow)
-- Invalid operation (stop trying to break it)
-
-Every error message is passive-aggressive by design.
+- Invalid operation 
 
 ## The Technical Stuff (For The Grade)
 
 - Language: C11 (because we're sophisticated like that)
-- Compiler: GCC with `-Wall -Wextra` (compiles with zero warnings because we're not animals)
+- Compiler: GCC with `-Wall -Wextra`
 - Memory: 512 KB (could fit on a floppy disk if those still existed)
 - Platform: Windows (sorry Mac users, you're on your own)
-- Architecture: Modular af (separates headers from implementations like a proper engineer)
-- Code style: Consistent (we use auto-format, obviously)
-
-## Project Structure (The Organized Chaos)
-
-```
-asm02/
-├── include/              <- header files (the contracts)
-│   ├── Config.h          <- all the magic numbers
-│   ├── FAT.h             <- FAT table stuff
-│   ├── Directory.h       <- directory entry things
-│   └── file_operations.h <- high-level file ops
-├── src/                  <- actual implementations
-│   ├── main.c            <- the interactive menu
-│   ├── fat.c             <- FAT implementation
-│   ├── directory.c       <- directory management
-│   └── file_operations.c <- file system operations
-├── obj/                  <- compiled object files (git ignored)
-├── bin/                  <- the final executable (also ignored)
-├── build.bat             <- one-click build script
-├── clean.bat             <- nuke everything script
-└── Makefile              <- for the make enthusiasts
-```
-
-## What You're Actually Grading
-
-Core requirements: all implemented and working
-Bonus features: all four of them (overachiever energy)
-Code quality: clean, commented, modular
-Documentation: you're reading it
-Build system: multiple options because options are nice
-Testing: verified and working (check TEST_RESULTS.md)
+- Architecture: Modular (separates headers from implementations like a proper engineer)
 
 ## Known Issues (The Honest Section)
 
@@ -217,7 +184,7 @@ Testing: verified and working (check TEST_RESULTS.md)
 
 ## Why This Exists
 
-Operating Systems assignment. Simulating a FAT file system from scratch. Building character. Learning pain. Getting that grade.
+Operating Systems assignment. Simulating a FAT file system from scratch. Building character.
 
 ## Final Notes
 
@@ -227,5 +194,4 @@ If you're reading this trying to copy for your own assignment: don't. Your prof 
 
 ---
 
-Built with spite and caffeine. OS Assignment 2, 2025.
 No AIs were harmed in the making of this project (they did most of the work).
